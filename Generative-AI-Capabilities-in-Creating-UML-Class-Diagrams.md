@@ -10,9 +10,9 @@ I first decided to experiment with Lucidchart AI. I chose it because it offers a
    *[pasted GitHub repo wiki system description here]*.”
 
 #### Follow-Up Prompts
-2. **“The boxes are too thin, make them wider so they are better readable.”**
+2. **“The boxes are too thin, make them wider so they are more readable.”**
 
-3. **“The boxes are still too thin, make them wider so they are better readable. Also make them wider next time you need to make any changes to the diagram.”**
+3. **“The boxes are still too thin, make them wider so they are more readable. Also make them wider next time you need to make any changes to the diagram.”**
 
 4. **“Provide roles and numbers for the associations as was given in the description.”**
 
