@@ -35,11 +35,11 @@ Lucidchart AI managed to correctly identify the main classes, attributes, and as
 - Out of all the prompts, only the first (initial generation) and the fourth (adding association roles and numbers) were executed mostly as I had hoped.
 - The subsequent refinements, such as adjusting arrow styles, ensuring bidirectional associations were properly displayed, and applying correct multiplicities, were largely ignored or incorrectly applied.
 - The lack of precision and flexibility in handling complex UML formatting (e.g., bidirectional associations, role names, qualifiers, or italics for abstract classes) significantly reduced its usefulness for detailed modeling work.
-- Lucidchart AI cannot generate code directly from the diagram, which limits its integration with further software design or implementation steps.
+- Lucidchart AI cannot generate code from the diagrams (at least not the free version).
 
 #### Conclusion
 
-While the AI-generated model provided a decent structural overview, it did not fully match the quality and completeness of the manually designed diagram from Task #2. The AI approach could have saved some initial setup time, but it still would have required extensive manual corrections to ensure accuracy and compliance with UML conventions. I would not recommend using this approach not only because it doesn't provide useful enough output, but also because LucidChart does not provide a way to generate code from the diagrams (at least not the free version).
+While the AI-generated model provided a decent structural overview, it did not fully match the quality and completeness of the manually designed diagram from Task #2. The AI approach could have saved some initial setup time, but it still would have required extensive manual corrections to ensure accuracy and compliance with UML conventions. I would not recommend using this approach not only because it doesn't provide useful enough output, but also because LucidChart does not provide a way to generate code from the diagrams.
 
 ## Second Approach: GitHub Copilot Pro
 
