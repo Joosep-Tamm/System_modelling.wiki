@@ -56,7 +56,29 @@ The UML Class Diagram has to be generated based on the following imaginary syste
 
 #### Follow-Up Prompts
 
-TODO
+2. **“I would change the following relationship types:
+* Scooter <--> ParkingZone (bidirectional association, because parkingZone doesnt own the scooter, it just knows which scooters are parking there)
+* ParkingZone --> Map (assoc from pzone to map, because map doesnt own the parkingzones, rather just knows where they are)
+* Trip doesnt have any direct relationship with invoice. 
+* PaymentTransaction does not have any direct relationship with the abstract User, but rather there should be an association from paymentTransaction to rider (riders are the ones who ride the scooters).
+* Rider to KeyCard should be a composition (rider is the owner), because when rider is deleted, the keycard should also be deleted.
+* PaymentTransaction --> Trip (payment knows about the trip, but the trip doesnt need to know about the payment)
+* Invoice --> PaymentTransaction (because invoice needs to know about the payments, but payment doesnt need to know about the invoice)
+* Rider --> trip (rider knows about the trips, but the trip doesnt need to know about the riders, because the PaymentTransaction knows about the trips and riders already)
+* HumanResourceManager --> AdminResponsibility (because hr needs to know about their responisblities, but responisbility doesnt need to know about its hr managers)
+* HRManager --> Employee (because hr manager needs to know their managed employees, but employee doesnt need to know their hr manager in our system)”**
+
+3. **“Cost is derived variable from travelDistance + duration”**
+
+4. **“Refer to the system description again, and for each relation: set a role and multiplicity on both end of the relation.”**
+
+5. **“Also include qualifiers for the following relations (in () brackets):
+parkingzone (scooterID) <--> Scooter (zoneID)
+There are some more, but i think you can figure it out on your own now. Adjust the multiplicities accordignly as well.”**
+
+6. **“You can see the errors your code produced from the pasted (pasted a screenshot of the PlantUML web interface showing the error) image. Fix them.”**
+
+7. **“There are still errors, which you can see from the pasted (pasted a screenshot of the PlantUML web interface showing the error) image. Fix them.”**
 
 ### Assessment
 
