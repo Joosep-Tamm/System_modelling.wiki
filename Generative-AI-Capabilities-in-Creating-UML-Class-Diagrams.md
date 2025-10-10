@@ -57,16 +57,16 @@ The UML Class Diagram has to be generated based on the following imaginary syste
 #### Follow-Up Prompts
 
 2. **“I would change the following relationship types:
-* Scooter <--> ParkingZone (bidirectional association, because parkingZone doesnt own the scooter, it just knows which scooters are parking there)
-* ParkingZone --> Map (assoc from pzone to map, because map doesnt own the parkingzones, rather just knows where they are)
-* Trip doesnt have any direct relationship with invoice. 
-* PaymentTransaction does not have any direct relationship with the abstract User, but rather there should be an association from paymentTransaction to rider (riders are the ones who ride the scooters).
-* Rider to KeyCard should be a composition (rider is the owner), because when rider is deleted, the keycard should also be deleted.
-* PaymentTransaction --> Trip (payment knows about the trip, but the trip doesnt need to know about the payment)
-* Invoice --> PaymentTransaction (because invoice needs to know about the payments, but payment doesnt need to know about the invoice)
-* Rider --> trip (rider knows about the trips, but the trip doesnt need to know about the riders, because the PaymentTransaction knows about the trips and riders already)
-* HumanResourceManager --> AdminResponsibility (because hr needs to know about their responisblities, but responisbility doesnt need to know about its hr managers)
-* HRManager --> Employee (because hr manager needs to know their managed employees, but employee doesnt need to know their hr manager in our system)”**
+- Scooter <--> ParkingZone (bidirectional association, because parkingZone doesnt own the scooter, it just knows which scooters are parking there)
+- ParkingZone --> Map (assoc from pzone to map, because map doesnt own the parkingzones, rather just knows where they are)
+- Trip doesnt have any direct relationship with invoice. 
+- PaymentTransaction does not have any direct relationship with the abstract User, but rather there should be an association from paymentTransaction to rider (riders are the ones who ride the scooters).
+- Rider to KeyCard should be a composition (rider is the owner), because when rider is deleted, the keycard should also be deleted.
+- PaymentTransaction --> Trip (payment knows about the trip, but the trip doesnt need to know about the payment)
+- Invoice --> PaymentTransaction (because invoice needs to know about the payments, but payment doesnt need to know about the invoice)
+- Rider --> trip (rider knows about the trips, but the trip doesnt need to know about the riders, because the PaymentTransaction knows about the trips and riders already)
+- HumanResourceManager --> AdminResponsibility (because hr needs to know about their responisblities, but responisbility doesnt need to know about its hr managers)
+- HRManager --> Employee (because hr manager needs to know their managed employees, but employee doesnt need to know their hr manager in our system)”**
 
 3. **“Cost is derived variable from travelDistance + duration”**
 
