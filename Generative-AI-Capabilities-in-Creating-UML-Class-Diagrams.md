@@ -76,9 +76,9 @@ The UML Class Diagram has to be generated based on the following imaginary syste
 parkingzone (scooterID) <--> Scooter (zoneID)
 There are some more, but i think you can figure it out on your own now. Adjust the multiplicities accordignly as well.”**
 
-6. **“You can see the errors your code produced from the pasted (pasted a screenshot of the PlantUML web interface showing the error) image. Fix them.”**
+6. **“You can see the errors your code produced from the pasted *(pasted a screenshot of the PlantUML web interface showing the error)* image. Fix them.”**
 
-7. **“There are still errors, which you can see from the pasted (pasted a screenshot of the PlantUML web interface showing the error) image. Fix them.”**
+7. **“There are still errors, which you can see from the pasted *(pasted a screenshot of the PlantUML web interface showing the error)* image. Fix them.”**
 
 ### Assessment
 
