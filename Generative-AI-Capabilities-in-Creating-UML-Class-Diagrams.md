@@ -86,7 +86,7 @@ TODO
 
 #### Successes
 
-TODO
+- Made me think again in some cases, whether the relationship should be composition, aggregation or association. This actually helped to improve the existing model.
 
 #### Shortcomings
 
