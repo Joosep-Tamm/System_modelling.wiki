@@ -99,8 +99,6 @@ The first three Copilot prompts delivered a solid PlantUML draft that already al
 Copilot Pro created a solid diagram from the very first prompt and repeatedly nudged me to reconsider the nature of several relationships, which strengthened the final design. I would recommend using it to initialize a model quickly and to challenge the existing diagram during later refinement rounds. Even when the assistant struggled with qualifiers, the back-and-forth forced me to reason about the constraints in a way that ultimately improved the manually maintained version.
 
 ---
----
----
 
 ## Overall Conclusion
 
