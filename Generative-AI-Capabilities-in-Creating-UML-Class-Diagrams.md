@@ -7,7 +7,7 @@ I first decided to experiment with Lucidchart AI. I chose it because it offers a
 #### Initial Prompt
 1. **“You have to make a UML class diagram for an imaginary scooter sharing system based on the following description:**
 
-   *[pasted GitHub repo wiki system description here]*.**”**
+   *[pasted GitHub repo wiki system description here]*.”
 
 #### Follow-Up Prompts
 2. **“The boxes are too thin, make them wider so they are more readable.”**
@@ -51,7 +51,7 @@ As a second approach, I used GitHub Copilot Pro (GPT-5 Codex model) to generate 
 
 1. **“You have to make a UML class diagram for an imaginary scooter sharing system based on the following description:**
 
-   *[pasted GitHub repo wiki system description here]*.**”**
+   *[pasted GitHub repo wiki system description here]*.”
 
 #### Follow-Up Prompts
 
