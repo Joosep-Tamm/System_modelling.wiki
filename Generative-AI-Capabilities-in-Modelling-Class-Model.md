@@ -35,7 +35,7 @@ Lucidchart AI managed to correctly identify the main classes, attributes, and as
 - Out of all the prompts, only the first (initial generation) and the fourth (adding association roles and numbers) were executed mostly as I had hoped.
 - The subsequent refinements, such as adjusting arrow styles, ensuring bidirectional associations were properly displayed, and applying correct multiplicities, were largely ignored or incorrectly applied.
 - The lack of precision and flexibility in handling complex UML formatting (e.g., bidirectional associations, role names, qualifiers, or italics for abstract classes) significantly reduced its usefulness for detailed modeling work.
-- Lucidchart AI cannot generate code from the diagrams (at least not the free version).
+- Lucidchart cannot generate code from the diagrams (at least not the free version). Not connected to the AI capabilities, but still wanted to point this out.
 
 #### Conclusion
 
