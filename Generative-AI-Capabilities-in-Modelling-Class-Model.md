@@ -1,5 +1,3 @@
-# Generative AI Capabilities in Modelling Class Model
-
 ## First Approach: Lucidchart AI
 
 I first decided to experiment with Lucidchart AI. I chose it because it offers a free, browser-based environment for automatically generating UML class diagrams from natural-language descriptions of a system. I wanted to explore how a visual-first, user-friendly platform interprets system specifications and transforms them into structured models without requiring manual coding. Lucidchart AI also provides interactive editing and layout capabilities, making it convenient to refine the generated diagrams and observe how the tool organizes relationships between classes in a more visual and intuitive way.
