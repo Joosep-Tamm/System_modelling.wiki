@@ -82,7 +82,7 @@ There are some more, but i think you can figure it out on your own now. Adjust t
 
 ### Assessment
 
-TODO
+The first three Copilot prompts delivered a solid PlantUML draft that already aligned better with my expectations than the Lucidchart output, and the assistant reacted quickly to structural tweaks like changing association directions. Problems appeared once I pushed for precise UML syntax in steps four through seven: adding qualifiers and end-specific multiplicities repeatedly broke the script, and the model could not recover even after I supplied screenshots of the errors. Despite those failures, Copilot still felt more flexible than Lucidchart because it engaged with the domain details and even suggested turning some associations into compositions, which helped me re-evaluate parts of the design.
 
 #### Successes
 
@@ -90,12 +90,13 @@ TODO
 
 #### Shortcomings
 
-TODO
+- Could not implement qualifiers and per-end multiplicities without breaking PlantUML syntax, even after multiple prompts.
+- Introduced errors when it attempted to create qualifiers. Failed to interpret the error screenshots, so each retry reintroduced different parsing issues.
+- You can't interactively draw arrows and change the boxes in PlantUML UI. The only way to generate diagrams in PlantUML is through special code. In my opinion this introduces unnecessary complexity, becasue it is much easier for us to just draw arrows and boxes in UI (the main reason why we didn't use PlantUML). Not connected to AI capabilities, but just wanted to point it out.
 
 #### Conclusion
 
-TODO
-TODO: As a sidenote, we didnt use plantUML because there was no way to edit the produced diagrams by hand on UI (drawing arrows by hand, moving the boxes, etc). Would have introduced substantial ovrehead, because we would have essentially had to learn a new language (imo much slower than just drawing boxes on the UI like with Modelio).
+Copilot Pro created a solid diagram from the very first prompt and repeatedly nudged me to reconsider the nature of several relationships, which strengthened the final design. I would recommend using it to initialize a model quickly and to challenge the existing diagram during later refinement rounds. Even when the assistant struggled with qualifiers, the back-and-forth forced me to reason about the constraints in a way that ultimately improved the manually maintained version.
 
 ---
 ---
@@ -103,4 +104,4 @@ TODO: As a sidenote, we didnt use plantUML because there was no way to edit the 
 
 ## Overall Conclusion
 
-TODO
+Both experiments showed that AI can accelerate the early stages of UML modeling, but Copilot Pro delivered results that were closer to production-ready. A practical workflow emerges from the comparison: feed the system description to Copilot Pro, let it draft a PlantUML model, then recreate and refine that design in a free UI-editable and code-generating tool such as Modelio while continuing a back-and-forth with Copilot to sanity-check relationship choices. This hybrid approach blends the speed and idea-generation of Copilot with the precise visual control of traditional modeling software, producing a diagram that is both accurate and easy to maintain.
