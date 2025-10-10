@@ -45,7 +45,17 @@ While the AI-generated model provided a decent structural overview, it did not f
 
 As a second approach, I used GitHub Copilot Pro (GPT-5 Codex model) to generate PlantUML code for the same system description. I selected this option because Github Copilot Pro is free of charge for university students and represents a coding-oriented generative AI specialized in understanding structured languages and software design patterns. I wanted to compare how a code-centric LLM interprets the same requirements compared to a diagram-centric tool, and to see whether it can produce a more detailed or syntactically precise UML model. This dual-tool approach allowed me to explore the strengths and limitations of both visual and code-based AI-assisted modeling workflows.
 
-### Comparison and Critical Assessment
+### Prompts Used
+
+#### Initial Prompt
+
+TODO
+
+#### Follow-Up Prompts
+
+TODO
+
+### Assessment
 
 TODO
 
