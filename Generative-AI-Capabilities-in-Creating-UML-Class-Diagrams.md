@@ -43,13 +43,14 @@ While the AI-generated model provided a decent structural overview, it did not f
 
 ## Second Approach: GitHub Copilot Pro
 
-As a second approach, I used GitHub Copilot Pro (GPT-5 Codex model) to generate PlantUML code for the same system description. I selected this option because Github Copilot Pro is free of charge for university students and represents a coding-oriented generative AI specialized in understanding structured languages and software design patterns. I wanted to compare how a code-centric LLM interprets the same requirements compared to a diagram-centric tool, and to see whether it can produce a more detailed or syntactically precise UML model. This dual-tool approach allowed me to explore the strengths and limitations of both visual and code-based AI-assisted modeling workflows.
+As a second approach, I used GitHub Copilot Pro (GPT-5 Codex model) in VSCode in agent mode to generate PlantUML code for the same system description. I selected this option because Github Copilot Pro is free of charge for university students and represents a coding-oriented generative AI specialized in understanding structured languages and software design patterns. I wanted to compare how a code-centric LLM interprets the same requirements compared to a diagram-centric tool, and to see whether it can produce a more detailed or syntactically precise UML model. This dual-tool approach allowed me to explore the strengths and limitations of both visual and code-based AI-assisted modeling workflows.
 
 ### Prompts Used
 
 #### Initial Prompt
 
-1. **“You have to make a UML class diagram for an imaginary scooter sharing system based on the following description:**
+1. **“Create me a UML Class Diagram in PlantUML. For that, create me a plantuml code file in the current folder.
+The UML Class Diagram has to be generated based on the following imaginary system's description:**
 
    *[pasted GitHub repo wiki system description here]*.”
 
