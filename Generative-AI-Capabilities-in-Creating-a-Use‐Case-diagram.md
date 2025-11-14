@@ -4,7 +4,7 @@ I first tried to create a use-case model with the AI used in the previous homewo
 
 ### Prompts Used
 
-1. Generate a use-case model for the following system. Make sure that the model has at least 10 use-cases, 4 actors, four association types, including generalization of use-cases and generalization of actors, “extend”, “include” relationships and any other elements principal for use-case modelling.
+1. **Generate a use-case model for the following system. Make sure that the model has at least 10 use-cases, 4 actors, four association types, including generalization of use-cases and generalization of actors, “extend”, “include” relationships and any other elements principal for use-case modelling.**
 ***[pasted GitHub repo wiki system description here]*.”**
 
 Erased AI then asked me some clarifying questions:
@@ -24,11 +24,11 @@ Answer: The model should focus on concrete roles, but should still include at le
 
 Answer: If the user ends a scooter ride and the scooter is parked outside the permitted ParkingZone, then a violation fee will be added.
 
-2. The diagram doesn't include a generalization association between use-cases, include that as well.
+2. **The diagram doesn't include a generalization association between use-cases, include that as well.**
 
-3. The association connectors overlap with each other too much, make them not overlap.
+3. **The association connectors overlap with each other too much, make them not overlap.**
 
-4. The extend association should also include the "condition" and "extension point", so it is more clear how it applies to the use-cases.
+4. **The extend association should also include the "condition" and "extension point", so it is more clear how it applies to the use-cases.**
 
 ### Assessment
 
