@@ -49,7 +49,7 @@ Eraser proved to be a good tool for generating an initial draft of the would-be 
 
 ## ChatGPT 
 
-The second model I decided to try out was ChatGPT. CHatGPT includes a plugin called Diagrams: Flowcharts & Mindmaps, which is specifically made to generate diagrams from natural language input. This version is however not free-of-charge, and requires a subscription to OpenAI ChatGPT to use. The plugin uses the application blocksandarrows to generate the diagrams.
+The second model I decided to try out was ChatGPT. CHatGPT includes a plugin called Diagrams: Flowcharts & Mindmaps, which is specifically made to generate diagrams from natural language input. However, this version is not free-of-charge, and requires a subscription to OpenAI ChatGPT to use. The plugin uses the application blocksandarrows to generate the diagrams.
 
 ### Prompts Used
 
