@@ -7,7 +7,7 @@ I searched online and found the most popular tool for creating a use-case diagra
 1. **Generate a "start ride" sequence model based on the following system. Make sure that the model has at least one, ideally two frames (opt, alt, loop) in it**
 ***[pasted GitHub repo wiki system description here]*.”**
 
-Erased AI then asked me some clarifying questions:
+Eraser AI then asked me some clarifying questions:
 1. Could you describe the exact sequence of interactions and messages that occur from the moment a rider initiates the 'start ride' process until the scooter status changes to 'inUse'? 
 
 Answer: The rider authenticates in the app, then payment authorization is checked and if authorization is received the scooter is unlocked and then the ride is started with scooter status becoming "inUse".
