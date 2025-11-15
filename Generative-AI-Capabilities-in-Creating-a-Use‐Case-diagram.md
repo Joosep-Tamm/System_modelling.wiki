@@ -78,7 +78,7 @@ Although the model first misunderstood me and generated a graph-style visualizat
 
 #### Conclusion
 
-Overall, the model that was generated was good. I was impressed by the AI's ability to make a graph that was very readable and understandable. After guiding it, the AI also included all the associations that I asked for. I would recommend this model, unfortunately the only caveat is that it costs to use.
+Overall, the model that was generated was good. I was impressed by the AI's ability to make a graph that was very readable and understandable. After guiding it, the AI also included all the associations that I asked for. I would recommend this model, the only caveat is that it costs to use.
 
 ---
 
